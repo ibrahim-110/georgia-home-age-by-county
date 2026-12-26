@@ -9,6 +9,7 @@ date-released: 2026-12-26
 version: "1.0.0"
 license: CC-BY-4.0
 url: "https://waterdamagecantonga.com/research/cherokee-county-home-age-plumbing"
+doi: 10.5281/zenodo.25650786
 keywords:
   - housing age
   - American Community Survey

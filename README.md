@@ -56,6 +56,8 @@ Source tables are B25034 (Year Structure Built) and B25035 (Median Year Structur
 - [Census Reporter](https://censusreporter.org/), used to retrieve the tables
 - This Old House, [How to Replace Polybutylene Piping with PEX](https://www.thisoldhouse.com/plumbing/how-to-replace-polybutylene-piping-with-pex) (polybutylene installation years)
 
+The files are also archived on Zenodo: [doi.org/10.5281/zenodo.25650786](https://doi.org/10.5281/zenodo.25650786)
+
 ## License and who made this
 
 The tables are shared under CC BY 4.0. The underlying estimates are Census Bureau data; please credit the Census Bureau for them.
