@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these tables, please cite them as below."
+type: dataset
+title: "Age of homes in Georgia (US) by county: housing units by era built, 2020-2024 ACS estimates"
+authors:
+  - name: "Canton Water Damage Repair"
+    website: "https://waterdamagecantonga.com"
+date-released: 2026-12-26
+version: "1.0.0"
+license: CC-BY-4.0
+url: "https://waterdamagecantonga.com/research/cherokee-county-home-age-plumbing"
+keywords:
+  - housing age
+  - American Community Survey
+  - census data
+  - Georgia
